@@ -1,3 +1,4 @@
+[TOC]
 
 # 1. Using R
 
@@ -13,8 +14,8 @@
 
 * `getwd()`			Get working directory
 * `setwd()`
-  * `ls()`			列出当前空间中的对象
-  * `rm(_objectlist_)`删除object list
+* `ls()`			列出当前空间中的对象
+* `rm(_objectlist_)`删除object list
 
 
 
@@ -100,9 +101,10 @@
 
 
 * **attach()**		添加数据框到R的搜索路径中（及时detach是良好的编程习惯）
-  * **with()**	`with(table, {a <<- summary(xyz)})` 
 
-    ​		赋值仅在函数括号内生效，所以需要使用特殊赋值符 <<-
+* **with()**	`with(table, {a <<- summary(xyz)})` 
+
+  ​		赋值仅在函数括号内生效，所以需要使用特殊赋值符 <<-
 
 #### 2.1.5 因子 factor
 
@@ -276,10 +278,6 @@ newdata <- olddata[which(q3 == "M" & q4 > 30)]
 ```r
 newdata <- subset(olddata, gender=="M" | age > 30, select=gender:q4)
 ```
-
-
-
-
 
 
 
